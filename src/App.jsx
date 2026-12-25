@@ -5,6 +5,7 @@ import viteLogo from "./assets/vite.svg";
 import "./App.css";
 import Home from "./Home.jsx";
 import About from "./About.jsx";
+import Skills from "./Skills.jsx";
 
 function App() {
   return (
@@ -35,9 +36,7 @@ function App() {
 
         <About />
 
-        <section id="skills" className="placeholder-section">
-          MY SKILLS — COMING NEXT
-        </section>
+        <Skills />
 
         <section id="projects" className="placeholder-section">
           MY PROJECTS — COMING NEXT
